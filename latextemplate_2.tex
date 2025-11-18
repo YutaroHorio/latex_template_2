@@ -1,0 +1,184 @@
+\documentclass[dvipdfmx]{jsarticle}
+\usepackage[dvipdfmx]{graphicx}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{float}
+\usepackage[margin=15truemm]{geometry}
+\usepackage{tikz}
+\usepackage{csvsimple}
+\usepackage{pdfpages}
+\usepackage{wrapfig}
+\usepackage{url}
+\usepackage{bm} 
+\usepackage{subcaption}
+\usepackage{listings,jvlisting}
+\lstset{
+  basicstyle={\ttfamily},
+  identifierstyle={\small},
+  commentstyle={\smallitshape},
+  keywordstyle={\small\bfseries},
+  ndkeywordstyle={\small},
+  stringstyle={\small\ttfamily},
+  frame={tb},
+  breaklines=true,
+  columns=[l]{fullflexible},
+  numbers=left,
+  xrightmargin=0zw,
+  xleftmargin=3zw,
+  numberstyle={\scriptsize},
+  stepnumber=1,
+  numbersep=1zw,
+  lineskip=-0.5ex
+}
+
+
+\begin{document}
+\rightline\today
+\begin{center}
+    {\Huge  タイトル}\\
+\end{center}
+
+\rightline{東京科学大学工学院機械系機械コース}
+\rightline{25M10920 \space\space 堀尾　優太郎}
+
+\pagenumbering{arabic}
+\vskip\baselineskip
+\section{目的}
+\label{atcievement}
+\section{実験方法}
+\label{method}
+\section{結果}
+\label{result}
+\section{考察}
+\label{consideration}
+\section{検討課題}
+\label{problem}
+
+\section*{参考文献}
+
+\begin{enumerate}
+    \item 
+\end{enumerate}
+
+\end{document}
+
+%方程式
+
+\begin{equation}
+    x=y
+    \label{equation}
+\end{equation}
+
+%グラフ
+
+\begin{tikzpicture}
+
+    \draw[->,>=stealth,semithick](-2,0)--(2,0)node[above]{$x$};%x軸
+    \draw[->,>=stealth,semithick](0,-1)--(0,3)node[right]{$y$};%y軸
+
+\end{tikzpicture}
+
+%画像
+\begin{figure}[H]
+    \begin{center}
+        \includegraphics[width=0.6\textwidth]{title.png}
+        \caption{タイトル}
+        \label{label}
+    \end{center}
+\end{figure}
+
+\begin{wrapfigure}{r}[0pt]{0.2\textwidth}
+    \begin{center}
+        \includegraphics[width=0.2\textwidth]{0.9.png}
+        \caption{タイトル}
+        \label{label}
+    \end{center}
+
+\end{wrapfigure}
+
+%表
+\begin{table} [H]
+    \begin{center}
+        \begin{tabular}{|c| c | c|} \hline
+        項目1 &項目2& 項目3\\ \hline
+        1 &2 & 3\\
+        1 &2 & 3\\
+        1 &2 & 3\\
+        1 &2 & 3\\ \hline
+        \end{tabular}
+    \caption{title}
+    \label{title}
+    \end{center}
+\end{table}
+
+%箇条書き
+
+\begin{quote}
+    \begin{itemize}
+        \item 
+    \end{itemize}
+\end{quote}
+
+\begin{itemize}
+    \item 
+\end{itemize}
+
+\begin{enumerate}
+    \item 
+\end{enumerate}
+
+%csv
+
+\begin{table}[H]
+    \begin{center}
+        \caption{titke}
+        \csvautotabular{title.csv}
+    \end{center}
+\end{table}
+
+%pdf
+\begin{center}
+    \includepdf[H]{Model.pdf}
+\end{center}
+
+%minipage
+\begin{figure}[H]
+    \begin{tabular}{cc}
+        \begin{minipage}[b]{0.5\hsize}
+            \centering
+            \includegraphics[width=0.9\textwidth]{title1.png}
+            \caption{title1}
+            \label{title1}
+        \end{minipage}
+        \begin{minipage}[b]{0.5\hsize}
+            \centering
+            \includegraphics[width=0.9\textwidth]{title2.jpg}
+            \caption{title2}
+            \label{title2}
+        \end{minipage}
+    \end{tabular}
+\end{figure}
+
+\begin{table}[h]
+    \caption{パラメーター}
+    \begin{subtable}{0.5\textwidth}
+        \centering
+        \begin{center}
+            \caption{回転数}
+            \csvautotabular{parameterkaku.csv}
+        \end{center}
+    \end{subtable}%
+    \begin{subtable}{0.5\textwidth}
+        \centering
+        \begin{center}
+            \caption{回転数}
+            \csvautotabular{parametermaru.csv}
+        \end{center}
+    \end{subtable}   
+\end{table}
+
+%programcode
+\begin{lstlisting}[caption=Arduinoのプログラムコード,label=Arduino]
+    for
+\end{lstlisting}
+
